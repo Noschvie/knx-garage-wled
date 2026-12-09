@@ -9,7 +9,7 @@
     "start": "node knx-garage-wled.js"
   },
   "dependencies": {
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "engines": {
     "node": ">=26"
